@@ -227,7 +227,8 @@ namespace Commercially.Vinconomy.GUI.Tabs
         private void UpdateNumServings()
         {
             MealStallSlot stall = StallProvider.GetStallSlot<MealStallSlot>(StallSlot);
-            this.Gui.Composer.GetDynamicText("numServings").SetNewText($"{NumServings} / {stall.ServingCapacity}");
+            // Stock updates also arrive while another tab is showing or the window is closed, when this text does not exist.
+            this.Gui.Composer.GetDynamicText("numServings")?.SetNewText($"{NumServings} / {stall.ServingCapacity}");
         }
 
         private bool TransferInBulk()
