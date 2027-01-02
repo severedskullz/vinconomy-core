@@ -94,7 +94,7 @@
                     "priority": 0,
                     "properties": {
                       "ownerTab": "Vinconomy.BuffetOwner",
-                      "customerTab": "Vinconomy.GachaStallCustomer"
+                      "customerTab": "Vinconomy.ShopCustomer"
                     }
                   }
                 ]
