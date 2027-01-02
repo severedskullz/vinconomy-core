@@ -423,7 +423,7 @@ namespace Commercially.Vinconomy.GUI.Tabs
 
         public override bool IsVisible()
         {
-            return true;
+            return CommUtils.IsLocalPlayerOwner(this.BlockEntity, ClientApi);
         }
 
         public override void OnGuiClosed()
